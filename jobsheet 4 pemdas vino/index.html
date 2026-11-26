@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>JavaScript Interaktif Siswa</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-container">
+
+        <!-- Header -->
+        <header class="web-header">
+            <h1>Dashboard Siswa</h1>
+
+            <button id="btn-toggle" class="toggle-theme">
+                Mode Gelap
+            </button>
+        </header>
+
+        <!-- Kalkulator Nilai -->
+        <section class="widget-card">
+
+            <h2>Kalkulasi Nilai Pemrograman</h2>
+
+            <p>
+                Masukkan nama dan nilai ujian untuk mengetahui
+                status kelulusan serta grade Anda.
+            </p>
+
+            <div class="input-group">
+                <label for="input-nama">Nama Lengkap</label>
+
+                <input
+                    type="text"
+                    id="input-nama"
+                    placeholder="Masukkan nama Anda"
+                >
+            </div>
+
+            <div class="input-group">
+                <label for="input-nilai">Nilai Ujian (0-100)</label>
+
+                <input
+                    type="number"
+                    id="input-nilai"
+                    placeholder="Contoh: 92"
+                    min="0"
+                    max="100"
+                >
+            </div>
+
+            <button id="btn-proses" class="action-btn">
+                Proses Data Nilai
+            </button>
+
+            <div id="box-hasil" class="result-box">
+                Hasil nilai akan ditampilkan di sini.
+            </div>
+
+        </section>
+
+
+        <!-- Looping -->
+        <section class="widget-card">
+
+            <h2>Looping Generator</h2>
+
+            <p>
+                Klik tombol untuk menampilkan
+                perulangan angka menggunakan JavaScript.
+            </p>
+
+            <button id="btn-loop" class="action-btn variant-btn">
+                Jalankan Perulangan
+            </button>
+
+            <div id="box-loop" class="result-box">
+                Hasil perulangan akan muncul di sini.
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

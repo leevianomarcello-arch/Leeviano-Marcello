@@ -1,0 +1,196 @@
+
+/* =========================
+   TAMPILAN DASAR
+========================= */
+
+body {
+    background-color: #f8fafc;
+    color: #1e293b;
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+
+    transition: 0.3s;
+}
+
+
+/* CONTAINER */
+
+.main-container {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+
+/* HEADER */
+
+.web-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+
+    border-bottom: 2px solid #e2e8f0;
+}
+
+
+/* KARTU */
+
+.widget-card {
+    background-color: white;
+
+    padding: 24px;
+    margin-bottom: 25px;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+
+/* INPUT */
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 6px;
+
+    font-weight: bold;
+}
+
+.input-group input {
+    box-sizing: border-box;
+    width: 100%;
+
+    padding: 10px;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+
+    font-size: 14px;
+}
+
+
+/* TOMBOL */
+
+.action-btn {
+    width: 100%;
+
+    padding: 12px;
+    margin-bottom: 15px;
+
+    background-color: #2563eb;
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.action-btn:hover {
+    background-color: #1d4ed8;
+}
+
+
+/* TOMBOL LOOPING */
+
+.variant-btn {
+    background-color: #0d9488;
+}
+
+.variant-btn:hover {
+    background-color: #0f766e;
+}
+
+
+/* TOMBOL DARK MODE */
+
+.toggle-theme {
+    padding: 8px 16px;
+
+    background-color: #334155;
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+
+    cursor: pointer;
+}
+
+
+/* KOTAK HASIL */
+
+.result-box {
+    background-color: #f1f5f9;
+
+    padding: 15px;
+
+    border-radius: 6px;
+    border-left: 4px solid #94a3b8;
+
+    min-height: 20px;
+
+    white-space: pre-line;
+}
+
+
+/* =========================
+   DARK MODE
+========================= */
+
+body.dark-theme {
+    background-color: #0f172a;
+    color: #f1f5f9;
+}
+
+body.dark-theme .widget-card {
+    background-color: #1e293b;
+    border-color: #334155;
+}
+
+body.dark-theme .result-box {
+    background-color: #334155;
+    border-left-color: #64748b;
+}
+
+body.dark-theme .input-group input {
+    background-color: #334155;
+    color: white;
+    border-color: #475569;
+}
+
+body.dark-theme .web-header {
+    border-bottom-color: #334155;
+}
+
+
+/* =========================
+   RESPONSIVE HP
+========================= */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .web-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .widget-card {
+        padding: 15px;
+    }
+}
